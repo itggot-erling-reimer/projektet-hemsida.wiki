@@ -1,3 +1,22 @@
+# 2018 - 05 - 18
+
+## Vad har jag gjort idag?
+
+*Implenterat stasis, samt ytterligare utformat min hemsida.
+
+## Vad har du lärt dig/vad var svårt?
+Implentera stasis var svårare än jag trodde, och det tog sin tid.
+## Vad ska du göra nästa gång?
+måste verkligen skynda för att utforma min hemsida utifrån mina skisser.
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
 # 2018 - 03 - 02
 
 ## Vad har jag gjort idag?`
